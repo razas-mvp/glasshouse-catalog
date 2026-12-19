@@ -306,7 +306,7 @@
       "sha256": "d7aae8501a3819ccac45871236147c50c755a17db18b20f08d8c61704d93f3bd",
       "author": "razas-mvp",
       "license": "MIT",
-      "version": "1.2.1",
+      "version": "1.2.0",
       "name": { "en": "Abyss" },
       "description": { "en": "Apps and inputs as bubbles in the deep sea. The water follows the clock: near the sunlit surface at noon, down into the midnight zone at midnight, with glowing jellyfish, the weather overhead and moonlight at night." },
       "previewUrl": "https://raw.githubusercontent.com/razas-mvp/glasshouse-abyss/v1.2.0/preview.png",
