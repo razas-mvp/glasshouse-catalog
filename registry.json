@@ -317,6 +317,23 @@
       "previewUrl": "https://raw.githubusercontent.com/razas-mvp/glasshouse-abyss/v1.2.0/preview.png",
       "requires": { "webos": 9, "glasshouse": "0.181.0" },
       "size": 1903264
+    },
+    {
+      "kind": "addon",
+      "id": "signal-overlay",
+      "repo": "dizzysound/glasshouse-signal-overlay",
+      "tag": "v1.0.0",
+      "downloadUrl": "https://github.com/dizzysound/glasshouse-signal-overlay/releases/download/v1.0.0/com.tvweb.addon.signal-overlay_1.0.0_all.ipk",
+      "sha256": "cf22ff1eff91627e8731f47d14ff77728807e4ef593a00092bdcb1f7ea4fe30f",
+      "sourceUrl": "https://github.com/dizzysound/glasshouse-signal-overlay/tree/v1.0.0",
+      "author": "dizzysound",
+      "license": "MIT",
+      "version": "1.0.0",
+      "name": { "en": "Signal overlay" },
+      "description": { "en": "A signal info strip, scopes (waveform, parade, histogram, vectorscope, CIE) and picture markers over the picture. Assign Signal info, Scopes and Markers to remote keys." },
+      "permissions": ["screen", "screenImage"],
+      "requires": { "glasshouse": "0.182.0", "api": 2 },
+      "size": 17888
     }
   ]
 }
