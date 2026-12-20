@@ -82,6 +82,22 @@
       "path": "packages/nosignals/dvd"
     },
     {
+      "kind": "addon",
+      "id": "hdmi-doctor",
+      "repo": "Bigdazza18/glasshouse-hdmi-doctor",
+      "tag": "v1.0.0",
+      "downloadUrl": "https://github.com/Bigdazza18/glasshouse-hdmi-doctor/releases/download/v1.0.0/com.tvweb.addon.hdmi-doctor_1.0.0_all.ipk",
+      "sha256": "cd65f55bf1ac383c0a925231cb44338ed13fbd359127a89583d8126e7236e14b",
+      "sourceUrl": "https://github.com/Bigdazza18/glasshouse-hdmi-doctor/tree/v1.0.0",
+      "author": "Bigdazza18",
+      "license": "MIT",
+      "version": "1.0.0",
+      "name": { "en": "HDMI Doctor" },
+      "description": { "en": "Checks the active HDMI signal against console, film and PC targets and explains what to try when a reading differs. Opens over the picture from the Glasshouse dashboard or a remote shortcut." },
+      "requires": { "api": 2, "glasshouse": "0.182.0" },
+      "size": 9130
+    },
+    {
       "kind": "launcher",
       "id": "example",
       "path": "packages/launchers/example"
